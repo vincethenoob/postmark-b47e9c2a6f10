@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="color-scheme" content="light dark">
+  <title>Happy Birthday, Mama Cherry</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display:wght@500;600;700&family=Special+Elite&display=swap">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <svg class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="cherries" viewBox="0 0 64 64">
+      <path d="M21 38Q35 19 33 7q4 16 13 31" fill="none" stroke="#6e7954" stroke-width="3" stroke-linecap="round"/>
+      <path d="M33 13Q40 1 54 7Q48 19 33 13Z" fill="#778259"/>
+      <path d="M18 35c-12-6-19 12-11 20 5 5 12 4 16 1 10-7 9-25-5-21zm26-1c-10-6-18 9-13 17 4 7 12 9 18 5 12-6 10-23-5-22z" fill="currentColor"/>
+      <path d="M11 45q1-4 5-5m22 4q1-4 5-5" fill="none" stroke="#f9c1b5" stroke-width="2" stroke-linecap="round"/>
+    </symbol>
+    <symbol id="blossom" viewBox="0 0 48 48">
+      <g fill="currentColor"><ellipse cx="24" cy="12" rx="8" ry="11"/><ellipse cx="24" cy="12" rx="8" ry="11" transform="rotate(72 24 24)"/><ellipse cx="24" cy="12" rx="8" ry="11" transform="rotate(144 24 24)"/><ellipse cx="24" cy="12" rx="8" ry="11" transform="rotate(216 24 24)"/><ellipse cx="24" cy="12" rx="8" ry="11" transform="rotate(288 24 24)"/></g>
+      <circle cx="24" cy="24" r="4" fill="#b88a52"/>
+    </symbol>
+  </svg>
+
+  <header class="mast"><svg aria-hidden="true"><use href="#cherries"/></svg><span data-copy="mast"></span></header>
+  <main>
+    <section class="opening" aria-labelledby="birthday">
+      <div class="opening-mark" aria-hidden="true">✧</div>
+      <h1 id="birthday"><span data-copy="greeting"></span><em data-recipient></em></h1>
+      <p class="opening-note" data-copy="intro"></p>
+      <div class="envelope">
+        <div class="envelope-paper" aria-hidden="true"></div>
+        <div class="flap" aria-hidden="true"></div>
+        <div class="folds" aria-hidden="true"></div>
+        <div class="postmark" aria-hidden="true">✦</div>
+        <div class="stamp" aria-hidden="true"><svg><use href="#cherries"/></svg></div>
+        <div class="address" aria-hidden="true"><small data-copy="address"></small><span data-recipient></span></div>
+        <button class="seal" id="seal" type="button" aria-controls="gift" aria-expanded="false">
+          <svg aria-hidden="true"><use href="#cherries"/></svg>
+        </button>
+      </div>
+      <p class="opening-hint" id="hint" data-copy="sealHint"></p>
+      <noscript><p>Please enable JavaScript to open the birthday letter.</p></noscript>
+    </section>
+
+    <div id="gift" hidden>
+      <section class="chapter" aria-labelledby="welcome">
+        <div class="paper welcome">
+          <svg class="flower" aria-hidden="true"><use href="#blossom"/></svg>
+          <h2 id="welcome" tabindex="-1" data-copy="welcome"></h2>
+          <p data-copy="welcomeText"></p>
+        </div>
+      </section>
+
+      <section class="chapter wish" aria-labelledby="wish-title">
+        <h2 id="wish-title" data-copy="wishTitle"></h2>
+        <svg id="cake" class="cake" viewBox="0 0 300 192" role="img" aria-label="Illustrated birthday cake with cherries and lit candles">
+          <ellipse cx="150" cy="174" rx="119" ry="8" fill="#a98550" opacity=".28"/>
+          <path d="M37 162h226q-8 14-30 14H67q-22 0-30-14Z" fill="#b78c54"/>
+          <rect x="58" y="105" width="184" height="56" rx="9" fill="#ac5558" stroke="#71383d" stroke-width="2"/>
+          <path d="M59 133h182v13H59Z" fill="#e9aca1"/>
+          <path d="M58 108q10-17 92-17t92 17v15q-12 10-23-1-12 12-23 0-12 12-23 0-12 12-23 0-12 12-23 0-12 12-23 0-12 12-23 0-12 12-23 0Z" fill="#f8dcc0" stroke="#71383d" stroke-width="2"/>
+          <g fill="#872e40" stroke="#71383d"><circle cx="82" cy="99" r="8"/><circle cx="217" cy="99" r="8"/><circle cx="101" cy="94" r="7"/><circle cx="199" cy="94" r="7"/></g>
+          <path d="M82 97l5-12m14 7 3-10m95 10-4-10m22 15-5-12" stroke="#6f7850" stroke-width="2" stroke-linecap="round"/>
+          <g fill="#789078" stroke="#485448" stroke-width="1.5"><rect x="114" y="56" width="10" height="48" rx="2"/><rect x="145" y="46" width="10" height="56" rx="2"/><rect x="176" y="56" width="10" height="48" rx="2"/></g>
+          <path d="m115 68 8-5m-8 17 8-5m-8 17 8-5m23-30 8-5m-8 17 8-5m-8 17 8-5m-8 17 8-5m23-22 8-5m-8 17 8-5m-8 17 8-5" stroke="#fcdbb7" stroke-width="2"/>
+          <path d="M119 56v-6m31-4v-6m31 16v-6" stroke="#513423" stroke-width="2"/>
+          <g class="flames" fill="#eea84b" stroke="#ac5834" stroke-width="1.4"><path d="M119 50q-13-2 0-20 12 18 0 20Z"/><path d="M150 40q-13-2 0-20 12 18 0 20Z"/><path d="M181 50q-13-2 0-20 12 18 0 20Z"/></g>
+        </svg>
+        <button class="action" id="candles" type="button" data-copy="candles"></button>
+        <p id="wish-message" class="wish-message" role="status"></p>
+      </section>
+
+      <section class="chapter" aria-labelledby="letters-title">
+        <h2 id="letters-title" data-copy="lettersTitle"></h2>
+        <div id="letter-tabs" class="tabs" role="tablist" aria-labelledby="letters-title"></div>
+        <div id="letters"></div>
+        <p id="love-status" class="sr-only" role="status"></p>
+      </section>
+
+      <section class="chapter album" aria-labelledby="album-title">
+        <h2 id="album-title" data-copy="albumTitle"></h2>
+        <p data-copy="albumIntro"></p>
+        <div id="gallery" class="gallery"></div>
+      </section>
+
+      <section class="chapter" aria-labelledby="videos-title">
+        <h2 id="videos-title" data-copy="videosTitle"></h2>
+        <p data-copy="videosIntro"></p>
+        <div id="videos" class="videos"></div>
+      </section>
+
+      <section class="chapter" aria-labelledby="reasons-title">
+        <div class="paper reasons">
+          <svg class="flower" aria-hidden="true"><use href="#blossom"/></svg>
+          <h2 id="reasons-title" data-copy="reasonsTitle"></h2>
+          <p id="reason" role="status" aria-atomic="true"></p>
+          <button class="action" id="next-reason" type="button" data-copy="nextReason"></button>
+        </div>
+      </section>
+
+      <footer class="chapter closing">
+        <svg class="flower" aria-hidden="true"><use href="#cherries"/></svg>
+        <h2 data-copy="closingTitle"></h2>
+        <p data-copy="closing"></p>
+        <p class="signature" data-copy="signature"></p>
+        <button class="action" id="celebrate" type="button" data-copy="celebrate"></button>
+        <p id="celebration-status" class="sr-only" role="status"></p>
+      </footer>
+    </div>
+  </main>
+
+  <dialog id="lightbox" aria-labelledby="photo-caption">
+    <button class="icon close" id="close-photo" type="button" data-label="closePhoto">×</button>
+    <figure>
+      <div id="large-photo" class="large-photo"></div>
+      <figcaption id="photo-caption" aria-live="polite"></figcaption>
+    </figure>
+    <nav aria-label="Album navigation">
+      <button class="icon" id="previous-photo" type="button" data-label="previousPhoto">←</button>
+      <span id="photo-count"></span>
+      <button class="icon" id="next-photo" type="button" data-label="nextPhoto">→</button>
+    </nav>
+  </dialog>
+
+  <div class="music-box" id="music-box" hidden>
+    <p id="music-status" role="status" hidden></p>
+    <button class="record" id="music" type="button" aria-pressed="false"><span aria-hidden="true">♪</span></button>
+  </div>
+  <audio id="song" loop preload="none"></audio>
+  <canvas id="petals" aria-hidden="true"></canvas>
+</body>
+</html>
